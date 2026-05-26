@@ -1,7 +1,6 @@
 # ===== GIT & GITHUB =====
 .git/
 .github/
-.gitignore
 
 # ===== SISTEM =====
 .DS_Store
@@ -33,6 +32,9 @@ tmp/
 temp/
 backup/
 logs/
+writable/cache/
+writable/logs/
+writable/session/
 
 # ===== DEPLOYMENT =====
 deploy.yml
@@ -44,19 +46,19 @@ test/
 __tests__/
 coverage/
 
-# ===== NODE / NPM (kalau ada asset frontend) =====
+# ===== NODE / NPM =====
 node_modules/
 package.json
 package-lock.json
 
-# ===== COMPOSER (jika tidak digunakan di produksi) =====
+# ===== COMPOSER / CI4 =====
 vendor/
-composer.json
-composer.lock
 vendor.zip
+
+# ===== MEDIA / UPLOADS =====
 uploads/
 assets/images/logo_*.jpg
 
-
-# Jangan commit konfigurasi database
+# ===== ARSIP LAMA & DATABASE =====
 includes/config.php
+arsip_lama/

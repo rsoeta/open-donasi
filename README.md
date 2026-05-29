@@ -53,3 +53,16 @@ Tampilan berbasis Bootstrap 5 + CSS toska lembut khas Open Donasi, nyaman di des
 ---
 
 ## 🧱 Struktur Folder Proyek
+
+## 🧱 Audit Jejak (Login Attempt Logging)
+
+login_logs
+
+CREATE TABLE login_logs (
+id INT AUTO_INCREMENT PRIMARY KEY,
+email_attempt VARCHAR(255) NOT NULL,
+ip_address VARCHAR(45) NOT NULL,
+user_agent TEXT,
+status ENUM('success', 'failed') NOT NULL,
+created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);

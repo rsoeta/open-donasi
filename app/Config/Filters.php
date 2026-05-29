@@ -34,6 +34,8 @@ class Filters extends BaseFilters
         'forcehttps'    => ForceHTTPS::class,
         'pagecache'     => PageCache::class,
         'performance'   => PerformanceMetrics::class,
+        // Tambahkan baris ini di bawah:
+        'auth'          => \App\Filters\AuthFilter::class,
     ];
 
     /**

@@ -35,6 +35,8 @@ logs/
 writable/cache/
 writable/logs/
 writable/session/
+writable/debugbar/*
+!writable/debugbar/.gitkeep
 
 # ===== DEPLOYMENT =====
 deploy.yml

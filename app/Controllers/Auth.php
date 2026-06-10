@@ -37,7 +37,7 @@ class Auth extends BaseController
         // =================================================================
         // 2. CLOUDFLARE TURNSTILE - Mencegah Bot
         // =================================================================
-        $isTurnstileEnabled = env('TURNSTILE_ENABLED') === 'true';
+        $isTurnstileEnabled = env('TURNSTILE_ENABLED'); // Cukup check boolean langsung
 
         if ($isTurnstileEnabled) {
             $cfResponse = $this->request->getPost('cf-turnstile-response');
@@ -45,7 +45,7 @@ class Auth extends BaseController
             $client = \Config\Services::curlrequest();
             $response = $client->post('https://challenges.cloudflare.com/turnstile/v0/siteverify', [
                 'form_params' => [
-                    'secret'   => env('0x4AAAAAADX87c9p942lLMhMzWHA4ZQuHIg'),
+                    'secret'   => env('TURNSTILE_SECRET_KEY'), // <--- Ganti dengan Nama Key di .env
                     'response' => $cfResponse,
                     'remoteip' => $ipAddress
                 ],

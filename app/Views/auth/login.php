@@ -19,9 +19,9 @@
                 <input type="password" name="password" required style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px; box-sizing:border-box;" placeholder="••••••••">
             </div>
 
-            <?php if (env('TURNSTILE_ENABLED') === 'true') : ?>
+            <?php if (env('TURNSTILE_ENABLED')) : ?>
                 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-                <div class="cf-turnstile" data-sitekey="0x4AAAAAADX87Y_Yy3dM9-LI"></div>
+                <div class="cf-turnstile" data-sitekey="0x4AAAAAADX87Y_Yy3dM9-LI" style="margin-bottom: 15px;"></div>
             <?php endif; ?>
 
             <button type="submit" style="width:100%; padding:12px; background:#2c7a7b; color:white; border:0; border-radius:6px; font-weight:bold; cursor:pointer; font-size:16px;">

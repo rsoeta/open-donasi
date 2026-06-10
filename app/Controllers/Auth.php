@@ -45,7 +45,7 @@ class Auth extends BaseController
             $client = \Config\Services::curlrequest();
             $response = $client->post('https://challenges.cloudflare.com/turnstile/v0/siteverify', [
                 'form_params' => [
-                    'secret'   => env('TURNSTILE_SECRET_KEY'),
+                    'secret'   => env('0x4AAAAAADX87c9p942lLMhMzWHA4ZQuHIg'),
                     'response' => $cfResponse,
                     'remoteip' => $ipAddress
                 ],
